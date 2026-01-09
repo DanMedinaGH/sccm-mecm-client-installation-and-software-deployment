@@ -6,6 +6,9 @@ remotely installing software, patch and update management, remote assistance and
 
 SCCM/MECM is **integrated with Active Directory** to discover and manage devices.
 
+## Acknowledgments
+This lab was created using [Cobuman's SCCM lab series](https://www.youtube.com/watch?v=s-E0ezzwSLo&t=1731s).
+
 ## SCCM Access
 To access SCCM, we launch the Configuration Manager Console located at:
 
